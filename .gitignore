@@ -1,2 +1,6 @@
 __pycache__
 .vscode
+
+#results and logs
+CUDA-CenterPoint/python_scripts/verification
+CUDA-CenterPoint/python_scripts/logs
